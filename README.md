@@ -7,17 +7,39 @@ I use GIS and Python to turn public data into maps and findings that planners ca
 Every project here includes:
 - **Maps** made in QGIS, ready for a report or presentation
 - **Code** that anyone can rerun to check the results
-- **A written finding** in plain language, with its limits stated 
+- **A written finding** in plain language, with its limits stated honestly
 
 ## Featured project: Where Is the Wealth in Broward County?
 
-![Median household income by census tract, Broward County](lab01_demographics/maps/map1_median_income.png)
+### Wealth, home values, the rent gap and flood exposure across 416 census tracts
 
-**Broward's wealth sits in the western suburbs and along the coast, while housing costs strain incomes almost everywhere.**
+**Broward's wealth sits in the western suburbs and along the coast, housing costs strain incomes almost everywhere, and flood risk reaches every neighborhood.**
 
-- **Wealth is concentrated.** Parkland, Southwest Ranches and Weston have median tract incomes above $150,000, about twice the county's $76,667.
-- **Housing costs outpace incomes.** Broward households earn about 4% less than the US median but pay about 35% more in rent. In 58% of tracts, a year of median rent takes more than 30% of median income.
-- **Flood risk reaches every tract.** The wealthiest tracts have a median of 48% of their land in a FEMA high-risk flood zone, compared with 34% for the most rent-burdened tracts.
+| # | Question | Finding | Status |
+| --- | --- | --- | --- |
+| 1 | Where is the wealth? | Parkland, Southwest Ranches and Weston have median tract incomes above $150,000, about twice the county's $76,667. | ✅ Answered |
+| 2 | What are homes worth compared with incomes? | Broward's median home value is 25% above the US median. A typical home costs 5.3 years of income, compared with 4.1 nationally. | ✅ Answered |
+| 3 | How much of their income goes to rent? | Households earn about 4% less than the US median but pay about 35% more in rent. In 58% of tracts, a year of median rent takes more than 30% of median income, the standard line for housing cost burden. | ✅ Answered |
+| 4 | Do wealthy and lower-income neighborhoods face the same flood risk? | No tract is free of risk. The wealthiest tracts have a median of 48% of their land in a FEMA high-risk flood zone, compared with 34% for the most rent-burdened tracts. | ✅ Answered |
+
+<table>
+<tr>
+<td width="50%"><img src="lab01_demographics/maps/map1_median_income.png" alt="Map of median household income by census tract"></td>
+<td width="50%"><img src="lab01_demographics/maps/map2_median_home_value.png" alt="Map of median home value by census tract"></td>
+</tr>
+<tr>
+<td align="center"><b>1. Where the wealth is</b></td>
+<td align="center"><b>2. Home values</b></td>
+</tr>
+<tr>
+<td width="50%"><img src="lab01_demographics/maps/map3_rent_gap.png" alt="Map of rent as a share of income by census tract"></td>
+<td width="50%"><img src="lab01_demographics/maps/map4_flood_exposure.png" alt="Map of tract land in FEMA high-risk flood zones"></td>
+</tr>
+<tr>
+<td align="center"><b>3. The rent gap</b></td>
+<td align="center"><b>4. Flood exposure</b></td>
+</tr>
+</table>
 
 **Built with:** Census data for 416 tracts, FEMA flood maps, four QGIS maps and an exploratory analysis in Python.
 
