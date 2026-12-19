@@ -52,7 +52,7 @@ The census does not measure wealth (savings, investments) directly, so this anal
 
 1. **Downloaded the data with Python.** `lab01_broward_acs.py` pulls the ACS tables from the Census API, calculates percentages and ratios, joins them to tract boundaries and saves one map-ready GeoPackage. Anyone can rerun it to reproduce the results.
 2. **Built two gap measures:** *rent-to-income* (a year of median rent as a % of median income) and *value-to-income* (how many years of median income the median home costs).
-3. **Checked reliability.** For each tract I computed the coefficient of variation (CV) of median income. 28 tracts (7%) have a CV above 30% and are flagged as unreliable.
+3. **Checked reliability.** For each tract I computed the coefficient of variation (CV) of median income. 27 unreliable + 1 with no estimate (7%) have a CV above 30% and are flagged as unreliable.
 4. **Ran a robustness check:** recalculated the median with and without the unreliable tracts.
 5. **Mapped income** in QGIS and Python, using 5 equal-count classes (quantiles), with the unreliable tracts hatched. I chose a purple-red ramp because a light green one hid the tract boundaries.
 6. **Added place names with spatial joins.** Each tract was matched to the city boundary it falls inside, and to the nearest OpenStreetMap neighborhood within one mile. Tracts with no neighborhood match (292 of 416) are labeled by city.
