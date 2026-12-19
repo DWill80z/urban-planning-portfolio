@@ -7,7 +7,7 @@ I use GIS and Python to turn public data into maps and findings that planners ca
 Every project here includes:
 - **Maps** made in QGIS, ready for a report or presentation
 - **Code** that anyone can rerun to check the results
-- **A written finding** in plain language, with its limits stated honestly
+- **A written finding** in plain language, with its limits stated 
 
 ## Featured project: Where Is the Wealth in Broward County?
 
