@@ -19,7 +19,7 @@ Every project here includes:
 | --- | --- | --- | --- |
 | 1 | Where is the wealth? | Parkland, Southwest Ranches and Weston have median tract incomes above $150,000, about twice the county's $76,667. | ✅ Answered |
 | 2 | What are homes worth compared with incomes? | Broward's median home value is 25% above the US median. A typical home costs 5.3 years of income, compared with 4.1 nationally. | ✅ Answered |
-| 3 | How much of their income goes to rent? | Households earn about 4% less than the US median but pay about 35% more in rent. In 58% of tracts, a year of median rent takes more than 30% of median income, the standard line for housing cost burden. | ✅ Answered |
+| 3 | How much of their income goes to rent? | Households earn about 4% less than the US median but pay about 35% more in rent. Found that in 58% of tracts, typical rent is unaffordable on typical local income (over 30%). | ✅ Answered |
 | 4 | Do wealthy and lower-income neighborhoods face the same flood risk? | No tract is free of risk. The wealthiest tracts have a median of 48% of their land in a FEMA high-risk flood zone, compared with 34% for the most rent-burdened tracts. | ✅ Answered |
 
 <table>
