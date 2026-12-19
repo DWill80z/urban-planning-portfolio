@@ -1,6 +1,7 @@
 # Where Is the Wealth in Broward County?
 
 **Lab 1 · Neighborhood demographic profile · Broward County, Florida**
+
 Tools: Python (geopandas, pandas, matplotlib, OSMnx) in Google Colab, QGIS · Data: ACS 2020–2024 5-year estimates, FEMA National Flood Hazard Layer
 
 ![Median household income by census tract, Broward County](maps/map1_median_income.png)
@@ -28,10 +29,22 @@ Four maps answer it: median household income (Map 1), median home value (Map 2),
 | Source | U.S. Census Bureau, American Community Survey (ACS) 2020–2024 5-year estimates, via the Census API |
 | Geography | 416 populated census tracts, Broward County (FIPS 12011), 2024 cartographic boundaries |
 | Population covered | 1,977,129 |
-| Variables | Median household income (B19013), median home value (B25077), median gross rent (B25064), households earning $200K+ (B19001), rent burden (B25070), vehicles (B08201), race and ethnicity (B03002) |
+| Census tables | Five ACS tables; see the key below |
 | Flood zones | FEMA National Flood Hazard Layer, Broward County (NFHL_12011C), effective July 31, 2024, with map revisions through September 2026 |
 | Place names | Census 2024 city boundaries; neighborhood names from OpenStreetMap |
 | Projection | Florida State Plane East, EPSG:2881 |
+
+### Key to the Census tables
+
+Each code is an American Community Survey table ID. Searching a code at [data.census.gov](https://data.census.gov) opens the original table.
+
+| Code | Table | What it measures | Used in |
+| --- | --- | --- | --- |
+| B19013 | Median household income | The income of the middle household in each tract | Map 1 |
+| B25077 | Median value (owner-occupied housing units) | What the middle owner-occupied home is worth | Map 2 |
+| B25064 | Median gross rent | Monthly rent plus utilities for the middle rental unit | Map 3 |
+| B19001 | Household income in the past 12 months | Households in each income range, used for the share earning $200K or more | Wealth stand-ins |
+| B25070 | Gross rent as a percentage of household income | How many renters pay 30% or more of their income on rent | Rent burden (64%) |
 
 The census does not measure wealth (savings, investments) directly, so this analysis uses three stand-ins: **median household income** (what people earn), **median home value** (what they own) and the **share of households earning $200K+** (where the top earners live).
 
